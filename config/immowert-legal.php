@@ -90,6 +90,7 @@ return [
         'kontaktformular'  => false,
         'bestellformular'  => false,   // Antragsstrecke ueber client.10-x.eu: true = iframe, 'api' = eigenes Formular (Shop-API)
         'adresssuche'      => false,   // Adressvorschlaege ueber LocationIQ (serverseitig)
+        'drlocal'          => false,   // DrLocal-Siegel als Bild von drlocal.de
         'dokument_check'   => false,   // kostenlose Dokumentauswertung ueber amtfinder.de
         'vertragsdaten'    => false,
         'paypal'           => false,
@@ -194,7 +195,7 @@ return [
     | die beim Deploy vergessen wurde, faellt sofort auf.
     |
     */
-    'version' => '1.4.0',
-    'stand'   => '2026-10-07',
+    'version' => '1.5.0',
+    'stand'   => '2026-10-23',
 
 ];

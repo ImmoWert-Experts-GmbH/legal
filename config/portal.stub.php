@@ -57,6 +57,7 @@ return [
         'stripe'          => false,   // Zahlungsabwicklung ueber Stripe
         'openstreetmap'   => false,   // Kartenkacheln von tile.openstreetmap.org
         'adresssuche'     => false,   // Adressvorschlaege ueber LocationIQ (serverseitig)
+        'drlocal'         => false,   // DrLocal-Siegel als Bild von drlocal.de
         'registrierung'   => false,
         'kommentare'      => false,
     ],

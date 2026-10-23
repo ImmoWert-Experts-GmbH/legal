@@ -137,7 +137,7 @@
     <p>Wir setzen derzeit kein Analysewerkzeug ein und erstellen keine Nutzungsprofile.</p>
 @endif
 
-@if (($svc['google_fonts'] ?? false) || ($svc['google_maps'] ?? false) || ($svc['openstreetmap'] ?? false) || ($svc['adresssuche'] ?? false))
+@if (($svc['google_fonts'] ?? false) || ($svc['google_maps'] ?? false) || ($svc['openstreetmap'] ?? false) || ($svc['adresssuche'] ?? false) || ($svc['drlocal'] ?? false))
     <h2>{{ $num() }}Eingebundene Inhalte und Dienste Dritter</h2>
     @if ($svc['google_fonts'] ?? false)
         <x-legal::ds.google-fonts />
@@ -150,6 +150,9 @@
     @endif
     @if ($svc['adresssuche'] ?? false)
         <x-legal::ds.adresssuche />
+    @endif
+    @if ($svc['drlocal'] ?? false)
+        <x-legal::ds.drlocal />
     @endif
 @else
     <h2>{{ $num() }}Keine Inhalte Dritter</h2>
