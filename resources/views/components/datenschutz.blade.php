@@ -64,7 +64,14 @@
 @if ($svc['cookies'] ?? true)
     <h2>{{ $num() }}Cookies</h2>
     <p>
-        Diese Website setzt keine Cookies zu Werbe-, Analyse- oder Trackingzwecken. Ein technisch
+        @if ($svc['google_ads'] ?? false)
+            Cookies zu Analysezwecken setzen wir nicht. Werbe-Cookies von Google Ads werden nur mit Ihrer
+            Einwilligung gesetzt (siehe „Google Ads und Conversion-Tracking“). Ihre Auswahl im
+            Einwilligungshinweis speichern wir im lokalen Speicher Ihres Browsers, damit er nicht bei jedem
+            Aufruf erneut erscheint (§ 25 Abs. 2 Nr. 2 TDDDG). Ein technisch
+        @else
+            Diese Website setzt keine Cookies zu Werbe-, Analyse- oder Trackingzwecken. Ein technisch
+        @endif
         notwendiges Sitzungs-Cookie wird nur gesetzt, wenn Sie ein Formular nutzen; es schützt vor
         missbräuchlichen Absendungen (CSRF-Schutz) und wird beim Schließen des Browsers gelöscht
         (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO).

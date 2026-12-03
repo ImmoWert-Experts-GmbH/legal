@@ -47,6 +47,8 @@ return [
         'cookies'         => true,
         'umami'           => false,   // selbst gehostete Statistik (umami.10-x.eu)
         'google_ads'      => false,   // Conversion-Tracking
+        'google_tag_manager'  => false,   // Ads-Tracking über GTM (nur mit google_ads)
+        'google_ads_enhanced' => false,   // Erweiterte Conversions, gehashte E-Mail (nur mit google_ads)
         'google_fonts'    => false,   // false = Schriften liegen im eigenen Bundle
         'google_maps'     => false,   // Karten-iframe
         'kontaktformular' => false,

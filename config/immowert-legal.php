@@ -85,6 +85,8 @@ return [
         'cookies'          => true,
         'umami'            => false,   // selbst gehostete Statistik (umami.10-x.eu) - einziges Analysewerkzeug
         'google_ads'       => false,
+        'google_tag_manager' => false,
+        'google_ads_enhanced' => false,
         'google_fonts'     => false,   // false = Schriften liegen im eigenen Bundle
         'google_maps'      => false,
         'kontaktformular'  => false,
@@ -195,7 +197,7 @@ return [
     | die beim Deploy vergessen wurde, faellt sofort auf.
     |
     */
-    'version' => '1.5.0',
-    'stand'   => '2026-10-23',
+    'version' => '1.6.0',
+    'stand'   => '2026-12-03',
 
 ];
